@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/CardView_Style"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="8dp"
+    android:layout_marginVertical="4dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp">
+
+        <!-- صورة ثابتة -->
+        <ImageView
+            android:id="@+id/iv_purchase_image"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ice_cart"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            app:tint="?attr/colorSecondary" />
+
+        <!-- اسم المنتج فقط -->
+        <TextView
+            android:id="@+id/tv_purchase_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="اسم المنتج"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/dark_text"
+            android:layout_toEndOf="@id/iv_purchase_image"
+            android:layout_marginStart="14dp"
+            android:layout_centerVertical="true" />
+
+        <!-- أزرار تعديل وحذف -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_edit"
+            style="@style/ButtonWithIcon"
+            android:contentDescription="@string/add_purchase_desc"
+            android:layout_width="50dp"
+            android:layout_height="wrap_content"
+            app:icon="@drawable/edit_"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginEnd="8dp"
+            app:tint="?attr/colorOnSecondary"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_delete"
+            android:contentDescription="@string/add_purchase_desc"
+            style="@style/ButtonWithIcon"
+            android:layout_width="50dp"
+            android:layout_height="wrap_content"
+            app:icon="@drawable/delete"
+            android:layout_toStartOf="@id/btn_edit"
+            android:layout_centerVertical="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginEnd="4dp"
+            app:tint="?attr/colorOnSecondary"/>
+
+    </RelativeLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ستايل موحد لجميع الأزرار -->
+    <style name="ButtonStyle" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">?attr/colorOnSecondary</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:minHeight">40dp</item>
+        <item name="android:fontFamily">@font/mirza_regular</item>
+        <item name="backgroundTint">?attr/colorSecondary</item>               <!-- لون الخلفية الموحد -->
+        <item name="cornerRadius">30dp</item>                        <!-- زوايا دائرية -->
+        <item name="android:stateListAnimator">@null</item>          <!-- إزالة التأثير الافتراضي للظل -->
+    </style>
+
+
+
+        <!-- ستايل الكاردات الموجودة في الصفحة الرئيسية في قائمة المشتريات-->
+        <style name="CardView_Style" parent="Widget.MaterialComponents.CardView">
+            <item name="cardBackgroundColor">?attr/colorSurface</item>
+            <item name="cardCornerRadius">12dp</item>
+            <item name="cardElevation">3dp</item>
+            <item name="android:shadowColor">#40000000</item>
+            <item name="android:shadowDx">1</item>
+            <item name="android:shadowDy">1</item>
+            <item name="android:shadowRadius">2</item>
+        </style>
+
+
+    <!-- ستايل شريط الأدوات -->
+    <style name="Bar_Style" parent="Widget.AppCompat.Toolbar">
+        <item name="titleTextColor">@color/white</item>
+        <item name="android:background">?attr/colorPrimary</item>
+    </style>
+
+    <!-- ستايل شريط التنقل السفلي -->
+        <style name="nav_style" parent="Widget.MaterialComponents.BottomNavigationView">
+            <!-- لون خلفية الشريط -->
+            <item name="android:background">?attr/colorPrimary</item>
+            <item name="fontFamily">@font/mirza_regular</item >
+            <!-- لون الأيقونة والنص في الحالة العادية -->
+            <item name="itemIconTint">?attr/colorOnPrimary</item>
+            <item name="itemTextColor">?attr/colorOnPrimary</item>
+            <!-- لون الأيقونة والنص عند التحديد -->
+            <item name="itemActiveIndicatorStyle">@style/ActiveIndicatorStyle</item>
+            <!-- حجم الأيقونة-->
+            <item name="itemIconSize">26dp</item>
+        </style>
+
+
+        <style name="ActiveIndicatorStyle" parent="Widget.MaterialComponents.BottomNavigationView">
+            <!-- لون خلفية العنصر النشط -->
+            <item name="color">@color/white</item>
+            <!-- جعل الزوايا دائرية بالكامل -->
+            <item name="cornerRadius">20dp</item>
+        </style>
+
+    <!-- ستايل الأزرار بالأيقونات -->
+    <style name="ButtonWithIcon" parent="Widget.MaterialComponents.Button">
+        <item name="iconGravity">textEnd</item>
+        <item name="iconPadding">8dp</item>
+        <item name="iconSize">18dp</item>
+        <item name="iconTint">@color/light_text</item>
+        <item name="android:backgroundTint">?attr/colorSecondary</item>
+    </style>
+
+    <!-- ستايل حوار الثيم -->
+        <style name="MyDialogTheme" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+            <item name="android:windowBackground">@drawable/dialog_bg</item>
+            <item name="android:windowMinWidthMajor">90%</item>
+            <item name="android:windowMinWidthMinor">90%</item>
+            <item name="android:windowIsFloating">true</item>
+            <item name="android:windowElevation">12dp</item>
+            <item name="strokeWidth">1dp</item>
+            <item name="strokeColor">?attr/colorPrimary</item>
+            <item name="android:windowAnimationStyle">@style/CustomDialogAnimation</item>
+        </style>
+
+
+    <style name="CustomDialogAnimation">
+        <item name="android:windowEnterAnimation">@anim/dialog_enter</item>
+        <item name="android:windowExitAnimation">@anim/dialog_exit</item>
+    </style>
+</resources>

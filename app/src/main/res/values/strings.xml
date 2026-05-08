@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">DailyBuyList</string>
+    <string name="add_purchase_desc">إضافة مشتريات جديدة</string>
+    <string-array name="categories">
+        <item>أغذيية</item>
+        <item>منظفات</item>
+        <item>أدوات</item>
+        <item>ملابس</item>
+        <item>أخرى</item>
+    </string-array>
+</resources>

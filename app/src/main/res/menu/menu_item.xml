@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menue"
+        app:showAsAction="always"
+        android:title=" "
+        android:icon="@drawable/menu_"
+        app:iconTint="?attr/colorOnPrimary">
+
+        <menu>
+            <item
+                android:id="@+id/mode"
+                android:title="تبديل الثيم"
+                app:showAsAction="never"
+                android:icon="@drawable/dark"
+                app:iconTint="?attr/colorSecondary"
+                
+                />
+
+            <item
+                android:id="@+id/info"
+                android:title="حول التطبيق"
+                app:showAsAction="never"
+                android:icon="@drawable/infor1"
+                app:iconTint="?attr/colorSecondary"
+                />
+
+            <item
+                android:id="@+id/exit"
+                android:title="الخروج من التطبيق"
+                app:showAsAction="never"
+                android:icon="@drawable/exit"
+                app:iconTint="?attr/colorSecondary"
+                />
+        </menu>
+
+    </item>
+
+</menu>

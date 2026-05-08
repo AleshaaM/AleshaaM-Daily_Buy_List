@@ -1,0 +1,35 @@
+<resources>
+    <!-- الثيم الأساسي الفاتح -->
+    <style name="Theme.App.Light" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_pink</item>
+        <item name="colorOnPrimary">@color/light_text</item>
+        <item name="colorPrimaryVariant">@color/secondary_pink</item>
+        <item name="colorSecondary">@color/secondary_pink</item>
+        <item name="colorOnSecondary">@color/light_text</item>
+        <item name="android:statusBarColor">?attr/colorPrimary</item>
+        <item name="colorSurface">@color/light_background_Card</item>
+        <item name="android:windowBackground">@color/light_background</item>
+        <item name="android:textColor">@color/dark_text</item>
+        <item name="materialButtonStyle">@style/ButtonStyle</item>
+        <item name="toolbarStyle">@style/Bar_Style</item>
+        <item name="bottomNavigationStyle">@style/nav_style</item>
+        <item name="materialCardViewStyle">@style/CardView_Style</item>
+    </style>
+
+    <!-- ثيمات فرعية -->
+    <style name="Theme.App.Purple" parent="Theme.App.Light">
+        <item name="colorPrimary">@color/primary_purple</item>
+        <item name="colorPrimaryVariant">@color/secondary_purple</item>
+        <item name="colorSecondary">@color/secondary_purple</item>
+    </style>
+    <style name="Theme.App.Blue" parent="Theme.App.Light">
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorPrimaryVariant">@color/secondary_blue</item>
+        <item name="colorSecondary">@color/secondary_blue</item>
+    </style>
+    <style name="Theme.App.Green" parent="Theme.App.Light">
+        <item name="colorPrimary">@color/primary_green</item>
+        <item name="colorPrimaryVariant">@color/secondary_green</item>
+        <item name="colorSecondary">@color/secondary_green</item>
+    </style>
+</resources>

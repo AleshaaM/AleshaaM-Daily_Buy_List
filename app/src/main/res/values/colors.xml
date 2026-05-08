@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ألوان أساسية -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="light_background">#E9E9E9</color>
+    <color name="light_background_Card">#E7E7E7</color>
+    <color name="dark_background">#3C3C3C</color>
+    <color name="light_text">#FFEFEF</color>
+    <color name="dark_text">#3C3C3C</color>
+    <color name="gray">#9E9E9E</color>
+    <color name="dark_gray">#5F5F5F</color>
+    <color name="dark_background_card">#595959</color>
+    <color name="dark_background_text">#C3C3C3</color>
+
+    <!-- ألوان الثيم -->
+    <color name="primary_pink">#BD6479</color>
+    <color name="secondary_pink">#D198A6</color>
+    <color name="primary_pink_dark">#C8687F</color>
+    <color name="secondary_pink_dark">#E6A1B1</color>
+    <color name="primary_purple">#6D5881</color>
+    <color name="secondary_purple">#A994B5</color>
+    <color name="primary_purple_dark">#7F6E8E</color>
+    <color name="secondary_purple_dark">#B8A0C5</color>
+    <color name="primary_blue">#3C5D81</color>
+    <color name="secondary_blue">#7799C8</color>
+    <color name="primary_blue_dark">#95B6C7</color>
+    <color name="secondary_blue_dark">#C1DEEB</color>
+    <color name="primary_green">#556240</color>
+    <color name="secondary_green">#87976A</color>
+    <color name="primary_green_dark">#96A57A</color>
+    <color name="secondary_green_dark">#CDDFB8</color>
+
+    <color name="fab_color">?attr/colorSecondary</color>
+</resources>

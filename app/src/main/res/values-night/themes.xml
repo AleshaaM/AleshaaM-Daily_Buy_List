@@ -1,0 +1,43 @@
+<resources>
+    <!-- الثيم الداكن الأساسي – نفس الاسم Theme.App.Light -->
+    <style name="Theme.App.Light" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_pink_dark</item>
+        <item name="colorOnPrimary">@color/dark_text</item>
+        <item name="colorPrimaryVariant">@color/secondary_pink_dark</item>
+        <item name="colorSecondary">@color/secondary_pink_dark</item>
+        <item name="colorOnSecondary">@color/dark_text</item>
+        <item name="colorSurface">@color/dark_background_card</item>
+        <item name="colorOnSurface">@color/dark_background_text</item>
+        <item name="android:windowBackground">@color/dark_background</item>
+        <item name="android:textColor">@color/light_text</item>
+        <item name="android:statusBarColor">@color/dark_background</item>
+        <item name="android:navigationBarColor">@color/dark_background</item>
+        <item name="toolbarStyle">@style/Bar_Style</item>
+        <item name="materialButtonStyle">@style/ButtonStyle</item>
+        <item name="bottomNavigationStyle">@style/nav_style</item>
+        <item name="materialCardViewStyle">@style/CardView_Style</item>
+    </style>
+
+    <!-- فروع ملونة بنفس الأسماء -->
+    <style name="Theme.App.Purple" parent="Theme.App.Light">
+        <item name="colorPrimary">@color/primary_purple_dark</item>
+        <item name="colorSecondary">@color/secondary_purple_dark</item>
+        <item name="colorOnSecondary">@color/dark_text</item>
+
+    </style>
+
+    <style name="Theme.App.Blue" parent="Theme.App.Light">
+        <item name="colorPrimary">@color/primary_blue_dark</item>
+        <item name="colorSecondary">@color/secondary_blue_dark</item>
+        <item name="colorOnSecondary">@color/dark_text</item>
+
+    </style>
+
+    <style name="Theme.App.Green" parent="Theme.App.Light">
+        <item name="colorPrimary">@color/primary_green_dark</item>
+        <item name="colorSecondary">@color/secondary_green_dark</item>
+        <item name="colorOnSecondary">@color/dark_text</item>
+
+    </style>
+
+</resources>

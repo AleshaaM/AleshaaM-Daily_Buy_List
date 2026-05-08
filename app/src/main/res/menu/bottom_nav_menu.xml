@@ -1,0 +1,18 @@
+<!-- res/menu/bottom_nav_menu.xml -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/statsFragment"
+        android:title="إحصائيات"
+        android:icon="@drawable/graph" />
+
+    <item
+        android:id="@+id/purchasesFragment"
+        android:title="مشتريات"
+        android:icon="@drawable/ice_cart" />
+    <item
+        android:id="@+id/settingsFragment"
+        android:title="إدارة"
+        android:icon="@drawable/edit_" />
+</menu>
